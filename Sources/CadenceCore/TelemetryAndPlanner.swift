@@ -23,7 +23,7 @@ public struct ComplicationScheduleEntry: Equatable, Sendable {
     public let overallProgress: Double
     public let isRunning: Bool
 
-    init(
+    public init(
         date: Date,
         presetTitle: String,
         phaseLabel: String,
