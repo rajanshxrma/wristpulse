@@ -1,6 +1,6 @@
 import Foundation
 
-/// Anchor-based timer state so watchOS app suspension on wrist-down incurs zero drift and zero background polling.
+/// Anchor-based timer state so the phase is recomputed from timestamps after watchOS suspends the app on wrist-down, with no background polling.
 public struct SessionSnapshot: Codable, Equatable, Sendable {
     public let presetTitle: String
     public let phases: [IntervalPhase]
