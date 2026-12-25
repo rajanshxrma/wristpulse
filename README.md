@@ -29,3 +29,5 @@ xcodebuild -project CadenceWatch.xcodeproj \
 - `CadenceCore` (Swift 6 package, strict concurrency): interval engine, complication boundary planner, bounded ring buffer, `OSSignposter` / `mach_task_basic_info` telemetry, and shared `ActivityAttributes` schema.
 - `CadenceWatchApp` (`watchOS`): SwiftUI vertical-page watch app with luminance-aware countdowns and presets.
 - `CadenceComplications` (`WidgetKit` extension): watch face complications and Smart Stack timeline provider.
+
+If you found this useful, consider starring the repo. It helps other people find it.
